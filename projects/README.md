@@ -13,7 +13,7 @@ ist dies aus der jeweiligen Projektbeschreibung ersichtlich.
 
 ## Datenbereitstellung
 
-Die Daten werden Euch projektweise in einem Box.UP-Verzeichnis bereitgestellt ([Link](https://boxup.uni-potsdam.de/s/WgoamrJjWBt6KAj), Passwort: umweltdatenverarbeitung). Von dort bitte die zip-Datei für Eurer Projekt runterladen und lokal bei Euch entpacken.
+Die Daten werden Euch projektweise in einem Box.UP-Verzeichnis bereitgestellt ([Link](https://boxup.uni-potsdam.de/s/dn596Eb2bdRgMRm), Passwort: RKpakKsna9SRNQZ). Von dort bitte für Eurer Projekt runterladen und ggf. lokal bei Euch entpacken.
 
 ## Abgabe der Projekte
 

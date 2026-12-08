@@ -31,7 +31,7 @@ leicht herausgefiltert werden können, andererseits aber der usprüngliche Messw
 
 Die Zeitreihendaten stehen auf dem [TERENO-Datenportal](https://ddp.tereno.net/ddp/) zur Verfügung,
 wurden aber zur Nutzung in diesem Kurs bereits heruntergeladen, vorprozessiert und unter Box.UP
-bereitgestellt ([Link](https://boxup.uni-potsdam.de/s/WgoamrJjWBt6KAj), Passwort: umweltdatenverarbeitung).
+bereitgestellt (siehe Link auf Übersicht der Projekte).
 
 ## Zu erzielende Ergebnisse / Arbeitsschritte
 

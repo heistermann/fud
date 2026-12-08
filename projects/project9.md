@@ -1,6 +1,6 @@
 ---
 layout: default
-title: CO2-Bilanz (nur Python)
+title: CO2-Bilanz (R+Pytho)
 nav_order: 9
 parent: Projekte
 ---
@@ -12,6 +12,7 @@ parent: Projekte
 ICOS steht für "Integrated Carbon Observation System" und umfasst mehr als 170 Messstationen in Europa. In diesem Projekt konzentrieren wir uns auf die sogenannten "Ecosystem Observations". An den betreffenden Stationen werden insbesondere vertikale Flüsse von Energie, Wasser und Kohlendioxid mittels so genannter Eddy-Flux-Türme erfasst. Ziel dieser Aufgabe ist die Darstellung von Kohlenstoffflüssen und der CO~2~-Konzentration auf unterschiedlichen Zeitskalen. Ferner soll das Stationsmessnetz mit einer Karte der Klimazonen nach Koeppen abgeglichen werden.
 
 ## Daten
+- Das Datenpaket liegt unter Box.UP zum Download (siehe Link auf Übersicht der Projekte)
 - `icos/FLUXES`: enthält für jeden ICOS Standort des Kollektivs "Ecosystem Observations" eine zip-Datei, die nach dem Land und dem Standortkürzel benannt ist. So enthält z.B. die Datei `ICOSETC_BE-Bra_FLUXES_L2.zip` die Daten für den Standort "Brasschaat" (Bra) in Belgien (BE). Jede dieser zip-Dateien enthält wiederum nur eine einzige csv-Datei mit den Eddy-Flux-Messdaten an der jeweiligen Station. Die Variablen sind in `icos/Fluxes_Variables.csv` beschrieben.
 - `icos/METEO`: genauso wie `icos/FLUXES`, aber mit meteorologischen Messdaten. Die Variablen sind in `icos/Meteo_Variables.csv` beschrieben.
 - `icos/stations.csv`: Enthält Metadaten der ICOS-Messstationen.

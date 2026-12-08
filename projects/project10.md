@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Niederschlagstrends (nur Python)
+title: Niederschlagstrends (R+Pytho)
 nav_order: 10
 parent: Projekte
 ---
@@ -17,6 +17,7 @@ Im vorliegenden Projekt setzt Du Dich mit der ERA5-Land Rekonstruktion der jähr
 
 ## Daten
 
+- Das Datenpaket liegt unter Box.UP zum Download (siehe Link auf Übersicht der Projekte)
 - `era5-prec.nc`: NetCDF-Datei mit monatlichen Mittelwerten der täglichen Niederschlagssumme für Europa (1951 bis heute) auf Basis von ERA5-Land
 - `dwd/rr/RR_Monatswerte_Beschreibung_Stationen.txt`: Stationsübersicht des DWD für Messstationen aus dem RR-Kollektiv (Niederschlag). Enthält u.a. die Stations-ID sowie Standortkoordinaten und Stationshöhe.
 - `dwd/rr/BESCHREIBUNG_RR.pdf`: Beschreibung der eigentlichen Daten 

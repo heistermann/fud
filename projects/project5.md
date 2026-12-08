@@ -20,7 +20,7 @@ des LfU Brandenburg die Grundwassserdynamik in Potsdam und Umgebung im Laufe der
 ## Daten
 
 Die Daten stehen auf der [Auskunftplattform Wasser](https://apw.brandenburg.de) zur Verfügung, wurden jedoch bereits
-zur Nutzung in diesem Kurs heruntergeladen und unter Box.UP bereitgestellt ([Link](https://boxup.uni-potsdam.de/s/WgoamrJjWBt6KAj), Passwort: umweltdatenverarbeitung).
+zur Nutzung in diesem Kurs heruntergeladen und unter Box.UP bereitgestellt (siehe Link auf Übersicht der Projekte).
 Da der Prozess des Downloads auf der APW etwas mühsam ist, wurden der Datensatz seit 2021 nicht mehr aktualisiert. Die Daten wurden
 nach dem Download auch schon einer gewissen Bereinigung unterzogen. Die ursprünglich heruntergeladenen Daten
 findest Du unter `gw/obs` als zip-Dateien. Du arbeitest aber mit den GW-Daten unter `gw/obs_bereinigt`.
