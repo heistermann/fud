@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Level 8 - Debugging
-nav_order: 8
+has_children: true
 permalink: /08_debugging
 ---
 
