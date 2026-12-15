@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Bonus: Debugging
+title: Level 8 - Debugging
 nav_order: 8
 permalink: /08_debugging
 ---
